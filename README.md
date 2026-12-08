@@ -8,6 +8,8 @@ Cosas pendientes:
 - Buscar legislacion relevante
 - Adaptar la pagina a la legislacion
 - Poner formulario de google drive
+- definir hosting
+- dominio .com, .pe o cual?
 
 # Paginas de ejemplo
 https://eja.com.pe/
@@ -17,6 +19,9 @@ https://www.munizlaw.com/
 https://www.estudiorodrigo.com/
 https://echecopar.com/
 https://www.prcp.com.pe/
+
+# Sitios de templates
+https://onepagelove.com/bootstrap-templates
 
 # Secciones segun gemini
 Ver md adjunto
