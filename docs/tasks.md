@@ -5,6 +5,7 @@
 - install live server extension
 - generar imagenes a poner
 - investigar widgets de bootstrap para secciones pendientes
+- mirar si es necesario cambiar fontawesome
 
 
 
