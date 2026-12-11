@@ -1,17 +1,11 @@
-Pagina web para el abogado Mario Renteria
+# Mario Renteria webpage
 
-# TODO
-Cosas pendientes:
-- Definir secciones
-- Buscar template adecuado
-- Modificar template
-- Buscar legislacion relevante
-- Adaptar la pagina a la legislacion
-- Poner formulario de google drive
-- definir hosting
-- dominio .com, .pe o cual?
+Webpage for Mario Renteria Lawyer.
 
-# Paginas de ejemplo
+## Description
+Static webpage based in [start bootstrap agency template](https://startbootstrap.com/theme/agency)
+
+Using the following pages as examples and ai input:
 - https://eja.com.pe/
 - https://www.perezllorca.com/es-pe/
 - https://www.rubio.pe/
@@ -20,30 +14,9 @@ Cosas pendientes:
 - https://echecopar.com/
 - https://www.prcp.com.pe/
 
-# Sitios de templates
-https://onepagelove.com/bootstrap-templates
+Templates sites checked:
+- https://startbootstrap.com/
+- https://onepagelove.com/bootstrap-templates
 
-# Secciones segun gemini
-Ver md adjunto
-# Legislacion segun gemini
-Ver md adjunto
-
-# Consultas Ivy
-- Definir secciones
-    - Barra de navegacion
-    - Portada (donde tu tienes la bandera): Suele haber una foto generica de la oficina, ya sea por fuera o un despacho y una frase.
-        - Que foto ponemos?
-        - Que frase ponemos? Por ejemplo "Asesoría legal estratégica en Derecho Corporativo y Laboral"
-    - Areas de práctica
-        - cuales son las de tu papa
-    - Perfil profesional (sobre mí)
-        - resumen de experiencia
-        - credenciales clave
-    - Contacto y ubicación
-        - mail?
-        - telefono?
-        - direccion?
-    - Pie de página
-        - Aviso de Privacidad / Protección de Datos
-        - Libro de Reclamaciones Virtual
-        - Copyright y mención al Colegio de Abogados correspondiente.
+## Getting started
+For local testing just serve the base folder of the repository, using an vscode extension or a static http server.
