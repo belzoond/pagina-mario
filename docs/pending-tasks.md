@@ -1,19 +1,12 @@
-- crear estructura de carpetas
-- bajar el template al repo
+- cambiar hero imagen
+- cambiar imagen de la barra de navegacion
+- cambiar esquemas de colores
 - llenar docs adicionales
 - pensar en textos temporales
-- install live server extension
-- generar imagenes a poner
 - investigar widgets de bootstrap para secciones pendientes
 - mirar si es necesario cambiar fontawesome
-
-
-
-
-# TODO
-Cosas pendientes:
 - Definir secciones
-- Buscar template adecuado
+- Buscar template adecuado alternativo si es necesario
 - Modificar template
 - Buscar legislacion relevante
 - Adaptar la pagina a la legislacion
