@@ -19,3 +19,4 @@ https://belzoond.github.io/pagina-mario/
         - Aviso de Privacidad / Protección de Datos
         - Libro de Reclamaciones Virtual
         - Copyright y mención al Colegio de Abogados correspondiente.
+- Definir el slogan, ahora es: Defendemos tus derechos como si fueran nuestros.

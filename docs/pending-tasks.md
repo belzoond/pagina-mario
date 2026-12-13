@@ -1,4 +1,4 @@
-- cambiar hero imagen
+- cambiar titulo pagina
 - secciones pendientes
     - Barra de navegacion
     - Portada (donde tu tienes la bandera): Suele haber una foto generica de la oficina, ya sea por fuera o un despacho y una frase.
@@ -17,6 +17,7 @@
         - Aviso de Privacidad / Protección de Datos
         - Libro de Reclamaciones Virtual
         - Copyright y mención al Colegio de Abogados correspondiente.
+- resumir datos mario para el timeline
 - cambiar imagen de la barra de navegacion
 - cambiar esquemas de colores
 - llenar docs adicionales
@@ -30,3 +31,5 @@
 - Poner formulario de google drive
 - definir hosting
 - dominio .com, .pe o cual?
+- Si cambian el nombre de la pagina cambiar el title de la pagina
+- dar mas legibilidad al texto del hero banner
