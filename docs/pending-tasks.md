@@ -1,11 +1,28 @@
 - cambiar hero imagen
+- secciones pendientes
+    - Barra de navegacion
+    - Portada (donde tu tienes la bandera): Suele haber una foto generica de la oficina, ya sea por fuera o un despacho y una frase.
+        - Que foto ponemos?
+        - Que frase ponemos? Por ejemplo "Asesoría legal estratégica en Derecho Corporativo y Laboral"
+    - Areas de práctica
+        - cuales son las de tu papa
+    - Perfil profesional (sobre mí)
+        - resumen de experiencia
+        - credenciales clave
+    - Contacto y ubicación
+        - mail?
+        - telefono?
+        - direccion?
+    - Pie de página
+        - Aviso de Privacidad / Protección de Datos
+        - Libro de Reclamaciones Virtual
+        - Copyright y mención al Colegio de Abogados correspondiente.
 - cambiar imagen de la barra de navegacion
 - cambiar esquemas de colores
 - llenar docs adicionales
 - pensar en textos temporales
 - investigar widgets de bootstrap para secciones pendientes
 - mirar si es necesario cambiar fontawesome
-- Definir secciones
 - Buscar template adecuado alternativo si es necesario
 - Modificar template
 - Buscar legislacion relevante
