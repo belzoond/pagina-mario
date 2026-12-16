@@ -1,10 +1,15 @@
-- cambiar titulo pagina
+- general
+    - modificar colores
+    - eliminar secciones no necesarias
 - secciones pendientes
     - Barra de navegacion
-    - Portada (donde tu tienes la bandera): Suele haber una foto generica de la oficina, ya sea por fuera o un despacho y una frase.
-        - Que foto ponemos?
-        - Que frase ponemos? Por ejemplo "Asesoría legal estratégica en Derecho Corporativo y Laboral"
+        - actualizar las secciones
+        - cambiar imagen
+    - Portada
+        - hacer mas legible el texto
     - Areas de práctica
+        - añadir la seccion
+        - proponer 3 o 4 iconos
         - cuales son las de tu papa
     - Perfil profesional (sobre mí)
         - resumen de experiencia
