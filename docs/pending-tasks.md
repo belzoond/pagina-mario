@@ -13,7 +13,7 @@
         - cuales son las de tu papa
     - Perfil profesional (sobre mí)
         - resumen de experiencia
-        - credenciales clave
+        - cambiar fotos timeline
     - Contacto y ubicación
         - mail?
         - telefono?
@@ -23,14 +23,11 @@
         - Libro de Reclamaciones Virtual
         - Copyright y mención al Colegio de Abogados correspondiente.
 - resumir datos mario para el timeline
-- cambiar imagen de la barra de navegacion
-- cambiar esquemas de colores
 - llenar docs adicionales
 - pensar en textos temporales
 - investigar widgets de bootstrap para secciones pendientes
 - mirar si es necesario cambiar fontawesome
 - Buscar template adecuado alternativo si es necesario
-- Modificar template
 - Buscar legislacion relevante
 - Adaptar la pagina a la legislacion
 - Poner formulario de google drive
