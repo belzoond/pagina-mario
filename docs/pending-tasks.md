@@ -15,9 +15,9 @@
         - resumen de experiencia
         - cambiar fotos timeline
     - Contacto y ubicación
-        - mail?
-        - telefono?
-        - direccion?
+        - ofuscar telefono
+        - telefono
+        - direccion
     - Pie de página
         - Aviso de Privacidad / Protección de Datos
         - Libro de Reclamaciones Virtual
@@ -35,3 +35,6 @@
 - dominio .com, .pe o cual?
 - Si cambian el nombre de la pagina cambiar el title de la pagina
 - dar mas legibilidad al texto del hero banner
+- widget whatsapp
+- limpiar imagenes no usadas
+- limpiar html no usado
