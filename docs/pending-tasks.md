@@ -1,6 +1,8 @@
 - general
     - modificar colores
     - eliminar secciones no necesarias
+    - definir url final
+    - revisar orden del menu
 - secciones pendientes
     - Barra de navegacion
         - actualizar las secciones
@@ -22,10 +24,6 @@
         - Aviso de Privacidad / Protección de Datos
         - Libro de Reclamaciones Virtual
         - Copyright y mención al Colegio de Abogados correspondiente.
-- resumir datos mario para el timeline
-- llenar docs adicionales
-- pensar en textos temporales
-- investigar widgets de bootstrap para secciones pendientes
 - mirar si es necesario cambiar fontawesome
 - Buscar template adecuado alternativo si es necesario
 - Buscar legislacion relevante
@@ -38,3 +36,26 @@
 - widget whatsapp
 - limpiar imagenes no usadas
 - limpiar html no usado
+- buscar imagenes sin derechos de autor
+- poner los videos
+- se me hace raro lo de dirige staff, o poner como que lleva gente pero luego ver solo su foto
+
+
+- Definir secciones
+    - Barra de navegacion
+    - Portada (donde tu tienes la bandera): Suele haber una foto generica de la oficina, ya sea por fuera o un despacho y una frase.
+        - Que foto ponemos?
+        - Que frase ponemos? Por ejemplo "Asesoría legal estratégica en Derecho Corporativo y Laboral"
+    - Areas de práctica
+        - cuales son las de tu papa
+    - Perfil profesional (sobre mí)
+        - resumen de experiencia
+        - credenciales clave
+    - Contacto y ubicación
+        - mail?
+        - telefono?
+        - direccion?
+    - Pie de página
+        - Aviso de Privacidad / Protección de Datos
+        - Libro de Reclamaciones Virtual
+        - Copyright y mención al Colegio de Abogados correspondiente.
